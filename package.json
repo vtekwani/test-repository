@@ -1,0 +1,9 @@
+{
+  "name": "remember-me-demo",
+  "version": "1.0.0",
+  "description": "Login form with a Remember Me option",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}
